@@ -1,0 +1,33 @@
+# Firebase keys / secrets
+ml/firebase_key.json
+ML/firebase_key.json
+dashboard/firebase_key.json
+*.json
+
+# WESAD dataset / large data
+ml/data/WESAD/
+ML/data/WESAD/
+*.zip
+*.rar
+*.7z
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment folders
+.venv/
+venv/
+env/
+classroom_ml/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,4 @@
+model,accuracy,f1_stress
+Logistic Regression,0.686508,0.024691
+Random Forest,0.736508,0.409253
+Rule-based,0.5134920634920634,0.16824966078697423
